@@ -1,0 +1,72 @@
+30-Days-Of-React
+https://github.com/Asabeneh/30-Days-Of-React/
+
+21-ReactJs-Projects
+https://github.com/WindingSnow/21-ReactJs-Projects
+
+React Projects
+https://react-projects.netlify.app/
+
+Awesome Penetration Testing 
+https://github.com/enaqx/awesome-pentest
+
+Payloads All The Things
+https://github.com/swisskyrepo/payloadsallthethings
+
+SECLIST
+https://github.com/danielmiessler/seclists
+
+Awesome-Hacking
+https://github.com/hack-with-github/awesome-hacking
+
+Pandas Exercises
+https://github.com/guipsamora/pandas_exercises
+
+Python Data Science Handbook
+https://github.com/jakevdp/PythonDataScienceHandbook
+
+100-Days-Of-ML-Code
+https://github.com/Avik-Jain/100-Days-Of-ML-Code
+
+Beginner Level Data Science Projects
+https://github.com/tkarim45/Beginner-Data-Science-Projects
+
+
+Computer-Science
+https://github.com/aw-junaid/Computer-Science
+
+Data-Science-Regular-Bootcamp
+https://github.com/imsanjoykb/Data-Science-Regular-Bootcamp
+
+Data Science Projects
+https://github.com/SUKHMAN-SINGH-1612/Data-Science-Projects
+
+Gitmastery
+https://gitmastery.me/intro/?stage=Intro&level=1
+
+Data Science for Beginners - A Curriculum
+https://github.com/microsoft/data-science-for-beginners
+
+zero-to-mastery-ml
+https://github.com/mrdbourke/zero-to-mastery-ml
+
+digital-forensics-lab
+https://github.com/vonderchild/digital-forensics-lab
+
+Frontend Mentor
+https://www.frontendmentor.io/home
+
+CSS TEMPLATES
+https://snipzy.dev/snippets/
+
+project-based-learning
+https://github.com/practical-tutorials/project-based-learning
+
+Python
+https://github.com/TheAlgorithms/Python
+
+Python
+https://github.com/TheAlgorithms/Python
+
+App Ideas Collection
+https://github.com/florinpop17/app-ideas
