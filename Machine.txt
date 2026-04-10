@@ -1,0 +1,36 @@
+ML 
+Single Variable Calculus
+https://www.youtube.com/playlist?list=PLE2215608E2574180
+
+Multivariable Calculus,
+https://www.youtube.com/playlist?list=PL4C4C8A7D06566F38
+
+Linear Algebra
+https://www.youtube.com/playlist?list=PLE7DDD91010BC51F8
+
+Probability and statistics-MIT
+https://www.youtube.com/playlist?list=PLl8XY7QVSa4aUyZAtL2Hlf_mx3LaSix9B
+
+
+https://github.com/microsoft/ML-For-Beginners
+Machine Learning for Beginners - A Curriculum
+
+
+https://github.com/josephmisiti/awesome-machine-learning?source=post_page-----347af89e13a7---------------------------------------
+Machine Learning & Deep Learning Tutorials
+https://github.com/ujjwalkarn/Machine-Learning-Tutorials?source=post_page-----347af89e13a7---------------------------------------
+Best-of Machine Learning with Python
+https://github.com/lukasmasuch/best-of-ml-python?source=post_page-----347af89e13a7---------------------------------------
+
+
+
+CS50’s Introduction to Artificial Intelligence with Python
+https://cs50.harvard.edu/ai/
+
+Overview Artificial Intelligence Course | Stanford CS221: Learn AI
+https://www.youtube.com/watch?v=J8Eh7RqggsU&list=PLoROMvodv4rO1NB9TD4iUZ3qghGEGtqNX
+
+Stanford CS547 HCI Seminar | Winter 2026 | What's Up with AI?
+https://www.youtube.com/watch?v=F-OxHWWg59o&list=PLoROMvodv4rPIdnIoOMmjjxZRqM1pPkLT
+
+https://www.youtube.com/watch?v=TsMuu1hesL4&list=PLoROMvodv4rOY-guvqRfbnBFt7yB4M0M-

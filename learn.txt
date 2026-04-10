@@ -1,0 +1,185 @@
+https://www.youtube.com/watch?v=5RZKlaPDF4s
+computer hardware
+https://www.youtube.com/watch?v=rl0jkP9kOMw
+https://www.youtube.com/watch?v=H-uypoRp470
+
+platforms
+codeforces
+
+reactjs
+odin project
+freecodecamp
+fullstackopen
+https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8 (javascript)
+https://www.freecodecamp.org/learn/full-stack-developer/
+
+
+exercism(C,python,
+javascript)
+https://www.learn-c.org/en/Hello%2C_World%21
+
+
+AWS Training and Certification
+https://login.us-east-1.auth.skillbuilder.aws/login?redirect_uri=https%3A%2F%2Fskillbuilder.aws%2FparseAuth&response_type=code&client_id=4ge76ro2nknc870bdudn76fkfm&state=1760212877TitQqC92NmvmPqoXg&code_challenge=xZhOl1gh31FgagVXFvdDfJFSm7oKr6Xjbdf3xJ8agtg&code_challenge_method=S256
+
+database 
+https://tikape.mooc.fi/syksy-2025/
+open courses
+https://learn.saylor.org/course/index.php?categoryid=9
+https://ocw.mit.edu/course-lists/language-specific-programming-courses/
+
+
+algo
+https://www.youtube.com/playlist?list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O
+https://www.youtube.com/playlist?list=PLDV1Zeh2NRsB6SWUrDFW2RmDotAfPbeHu
+https://www.youtube.com/playlist?list=PLDV1Zeh2NRsDGO4--qE8yH72HFL1Km93P
+https://www.youtube.com/playlist?list=PLrmLmBdmIlpsHaNTPP_jHHDx_os9ItYXr
+DSA python
+https://www.youtube.com/playlist?list=PLzgPDYo_3xukPJdH6hVQ6Iic7KiJuoA-l
+
+c https://www.youtube.com/playlist?list=PLXj4XH7LcRfAhaLFnq4fQ5ASOqKd08-Us
+
+github resoursec dsa
+https://github.com/4ndrelim/data-structures-and-algorithms?tab=readme-ov-file
+https://github.com/TheAlgorithms
+https://github.com/kdn251/interviews
+
+https://blog.algomaster.io/p/15-leetcode-patterns
+
+algoritms
+https://www.youtube.com/watch?v=xwI5OBEnsZU
+
+netcat
+https://www.youtube.com/watch?v=X2zfIqNqVU0
+
+DSA resource
+https://dev.to/naime_molla/top-10-free-resources-to-learn-data-structures-and-algorithms-in-2024-4i4j?utm_source=chatgpt.com
+https://www.mygreatlearning.com/academy/learn-for-free/courses/data-structures-in-c?utm_source=chatgpt.com
+DSA freecodecmp
+https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/#basic-javascript
+https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/#learn-introductory-javascript-by-building-a-pyramid-generator
+https://www.freecodecamp.org/learn/full-stack-developer/
+
+neetcode.io
+freecodecamp javascript
+opendsa-server.cs.vt.edu
+opendsa-server.cs.vt.edu
+
+freecodecamp.org/learn/javascript-algorithms-and-data-structures
+Grind 75 - A better Blind 75 you can customize, by the author of Blind 75
+techinterviewhandbook.org
+Design Dynamic Array (Resizable Array) - NeetCode
+neetcode.io
+
+web hacking
+https://www.youtube.com/watch?v=ZBi8Qa9m5c0&list=PLLKT__MCUeixCoi2jtP2Jj8nZzM4MOzBL&index=1
+
+Computer Systems Security
+https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/
+
+DevOps with Docker
+https://courses.mooc.fi/org/uh-cs/courses/devops-with-docker
+
+Java Programming
+https://java-programming.mooc.fi/
+
+Test-Driven Development
+https://tdd.mooc.fi/
+
+Data Analysis with Python 2024-2025
+https://courses.mooc.fi/org/uh-cs/courses/data-analysis-with-python-2024-2025
+
+Database Basics
+https://tikape.mooc.fi/syksy-2020/index
+
+Programming and Data Structures
+https://www.youtube.com/watch?v=4OGMB4Fhh50&list=PLBlnK6fEyqRhX6r2uhhlubuF5QextdCSM
+
+
+
+How Does the Global Economy work? | Planet Finance Compilation | FD Finance
+https://www.youtube.com/watch?v=CMKld7N0aic
+
+Inside the Dark World of Assassins (Full Episode) | Trafficked: Underworlds with Mariana van Zeller
+https://www.youtube.com/watch?v=uu884SmwKFw
+
+blackrock
+https://www.youtube.com/watch?v=52erXtIt3_0
+
+projects hands on
+https://github.com/practical-tutorials/project-based-learning?tab=readme-ov-file
+
+python projects (immediately)
+https://github.com/x4nth055/pythoncode-tutorials?tab=readme-ov-file
+
+
+Ethical-Hacking-Tools
+https://github.com/hhhrrrttt222111/Ethical-Hacking-Tools
+
+Malware-Exhibit
+https://github.com/alvin-tosh/Malware-Exhibit
+
+Ethical Hacking Projects for Beginners
+https://github.com/0xrajneesh/Ethical-Hacking-Projects-for-beginners
+
+
+
+MalwareSourceCode
+https://github.com/vxunderground/MalwareSourceCode
+
+hackin
+https://github.com/The-Art-of-Hacking
+
+python DSA
+https://github.com/workwithshreesh/DSA
+
+Distributed Systems
+https://www.youtube.com/watch?v=cQP8WApzIQQ&list=PLrw6a1wE39_tb2fErI4-WkMbsvGQk9_UB
+
+python MIT
+https://www.youtube.com/watch?v=xAcTmDO6NTI&list=PLUl4u3cNGP62A-ynp6v6-LGBCzeH3VAQB
+
+ALGORITHM MIT
+https://www.youtube.com/watch?v=ZA-tUyM_y7s&list=PLUl4u3cNGP63EdVPNLG3ToM6LaEUuStEY
+https://ocw.mit.edu/courses/6-046j-introduction-to-algorithms-sma-5503-fall-2005/
+https://ocw.mit.edu/courses/6-045j-automata-computability-and-complexity-spring-2011/
+https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/
+https://www.youtube.com/watch?v=ZA-tUyM_y7s&list=PLUl4u3cNGP63EdVPNLG3ToM6LaEUuStEY
+
+computer vision
+https://www.youtube.com/watch?v=tY2gczObpfU&list=PLUl4u3cNGP63pfpS1gV5P9tDxxL_e4W8O
+
+psychology
+https://www.youtube.com/watch?v=mKq1Ff4_jbk&list=PLHSIfioizVW0CGYhX-cMRKPprFjWbLvm_
+
+Data structures
+https://www.youtube.com/playlist?list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P
+https://www.youtube.com/watch?v=RBSGKlAvoiM
+abdul bary
+https://www.youtube.com/watch?v=0IAPZzGSbME&list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O
+algo MIT
+https://www.youtube.com/watch?v=ZA-tUyM_y7s&list=PLUl4u3cNGP63EdVPNLG3ToM6LaEUuStEY
+
+ Introduction to Data Structures and Algorithms 
+https://www.youtube.com/watch?v=RpRRUQFbePU&list=PLE621E25B3BF8B9D1
+
+CI/CD in Production with Jenkins – Complete DevOps Course
+https://www.youtube.com/watch?v=uHNOqKdqQas
+
+https://www.youtube.com/watch?v=DXOq1xiIaF0
+Excel Tutorial Beginner to Advanced
+
+UNSW eLearning
+https://www.youtube.com/@unswelearning/playlists
+
+Introduction to Embedded Systems
+https://www.youtube.com/watch?v=3xOO7Gw8tjk&list=PLHSIfioizVW19LZpSgPqt3GELDF2WuTK-
+
+CS3 Lecture 1: Design in Computing 
+https://www.youtube.com/watch?v=coserN4FO3g&list=PL0C5D85DBA20E685C
+
+ELEC2141 Digital Circuit Design 
+https://www.youtube.com/watch?v=esAE1WLAubM&list=PLB52B8F4E464CEEF7
+
+Programming Methodology (Stanford)
+https://www.youtube.com/watch?v=KkMDCCdjyW8&list=PLBBA9D02B544B48CB

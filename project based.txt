@@ -1,0 +1,22 @@
+project based 
+https://gist.github.com/sydrawat01/ac535be661bd16154a52c6af010cbfa7?utm_source=chatgpt.com
+
+software eng. MUST
+https://github.com/jwasham/coding-interview-university
+
+
+https://github.com/sindresorhus/awesome
+
+https://github.com/codecrafters-io/build-your-own-x
+
+
+https://github.com/practical-tutorials/project-based-learning#python
+
+App Ideas
+https://github.com/florinpop17/app-ideas?tab=readme-ov-file
+
+good repo for hacking and reverse engineering
+https://github.com/sindresorhus/awesome?tab=readme-ov-file
+
+projects
+https://github.com/codecrafters-io/build-your-own-x
