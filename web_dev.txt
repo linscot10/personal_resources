@@ -1,0 +1,10 @@
+https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8#learn-introductory-javascript-by-building-a-pyramid-generator
+https://www.freecodecamp.org/learn/javascript-v9/#lab-voting-system
+freecodecamp.org/learn/javascript-algorithms-and-data-structures
+https://www.freecodecamp.org/learn/front-end-development-libraries-v9/workshop-tailwind-pricing-component/step-1
+https://courses.mooc.fi/org/uh-cs/courses/data-analysis-with-python-2024-2025/chapter-5/machine-learning-linear-regression
+
+
+webdev
+https://github.com/covuworie/web-development-2020-guide
+https://github.com/microsoft/web-dev-for-beginnersz
