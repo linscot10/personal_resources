@@ -34,3 +34,7 @@ Stanford CS547 HCI Seminar | Winter 2026 | What's Up with AI?
 https://www.youtube.com/watch?v=F-OxHWWg59o&list=PLoROMvodv4rPIdnIoOMmjjxZRqM1pPkLT
 
 https://www.youtube.com/watch?v=TsMuu1hesL4&list=PLoROMvodv4rOY-guvqRfbnBFt7yB4M0M-
+
+
+Machine Learning for Beginners - A Curriculum
+https://github.com/microsoft/ML-For-Beginners
