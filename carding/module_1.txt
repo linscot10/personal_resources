@@ -1,0 +1,825 @@
+This is an excellent initiative. Teaching this from the attacker's perspective is precisely the right approach—it allows investigators to think like their targets and anticipate their next moves. Below is the comprehensive lecture material for Module 1, designed to be delivered over 5 days.
+
+---
+
+# MODULE 1: LEGAL FRAMEWORK & FINANCIAL ECOSYSTEM
+## Instructor's Comprehensive Lecture Notes
+
+---
+
+### Day 1: Legal Framework & Investigative Boundaries
+**Duration:** 4 hours lecture + 1 hour discussion
+
+---
+
+#### 1.1 Opening Remarks (30 minutes)
+
+**Instructor Script:**
+
+"Officers, welcome to the first module of the Certified Carding Countermeasures Course. Before we begin, I need you to understand something critical: we are about to study the methods of criminals. We will discuss how they steal card data, how they validate it, and how they cash out. **This knowledge is a weapon, but like any weapon, it must be used responsibly.**
+
+The judge who recommended this course made it clear: the goal is to counter crime, not to enable it. Every technique we discuss here will be used exclusively for:
+1. Detecting ongoing attacks
+2. Building prosecutable cases
+3. Developing countermeasures
+
+You will operate as **observers and analysts**, not participants. You will never test stolen cards on live systems. You will never interact with criminals as a buyer. Your role is intelligence gathering and prosecution support."
+
+---
+
+#### 1.2 Relevant Legislation (90 minutes)
+
+**A. Understanding the Legal Landscape**
+
+Before we discuss how carding works, you must understand the laws that make it illegal and the legal authorities you have to investigate it.
+
+**Key Statutes in Most Jurisdictions:**
+
+| Offense | Typical Statute | Penalty |
+|---------|-----------------|---------|
+| Credit Card Fraud | Unauthorized use of payment instrument | 5-15 years |
+| Identity Theft | Obtaining/using personal identifying information | 3-10 years |
+| Computer Misuse | Unauthorized access to computer systems | 2-7 years |
+| Money Laundering | Concealing proceeds of crime | 5-20 years |
+| Conspiracy | Planning with others to commit fraud | Same as underlying offense |
+
+**The Kenya Context (Adapt for your jurisdiction):**
+
+> "For our jurisdiction, the Computer Misuse and Cybercrimes Act provides the framework for prosecution. Section 12 specifically addresses unauthorized access to computer systems. Section 16 covers fraud. Section 23 deals with identity theft and impersonation."
+
+**B. Legal Boundaries for Dark Web Investigation**
+
+As we will be accessing dark web platforms for intelligence gathering, you must understand the legal boundaries:
+
+**WHAT IS LEGAL (with proper authorization):**
+- Viewing publicly accessible .onion sites
+- Taking screenshots for evidence
+- Downloading publicly posted breach data
+- Monitoring forum discussions
+- Collecting cryptocurrency addresses
+
+**WHAT IS ILLEGAL:**
+- Making purchases of stolen data
+- Creating accounts using false identities
+- Engaging in transactions of any kind
+- Distributing or sharing illegal content
+- Interacting with minors or illegal materials
+
+**Instructor Note:** "I want to emphasize this point because it is the most common place where investigations go wrong. You are here to **observe**, not to **participate**. The moment you purchase a stolen credit card 'for research purposes,' you have committed a crime. There is no 'undercover exemption' for buying stolen goods."
+
+**C. Evidence Admissibility**
+
+For digital evidence to be admitted in court, it must meet these standards:
+
+1. **Relevant** - Proves or disproves a fact at issue
+2. **Authentic** - What it claims to be
+3. **Not hearsay** - Or falls under exception
+4. **Chain of Custody** - Documented from collection to court
+
+> "This last point is where many cases fail. If you cannot prove who had the evidence and that it was not altered, the judge will exclude it. Every piece of digital evidence must be hashed, logged, and secured."
+
+---
+
+#### 1.3 The Attacker's Perspective: Why Carding Works (60 minutes)
+
+**Instructor Script:**
+
+"To defeat carding, you must first understand why it works. Let me walk you through the economics of this crime from the attacker's point of view."
+
+**A. The Economics of Carding**
+
+**The Attacker's Business Model:**
+
+1. **Acquisition Cost**: Stolen card data costs between **$2 and $50** per card on dark web markets
+2. **Validation Rate**: Only 10-30% of stolen cards are still active
+3. **Return on Investment**: A single valid card can yield **$500-$5,000** in fraudulent purchases
+4. **Profit Margin**: Even with a 10% success rate, carding is highly profitable
+
+**Real-World Example:**
+
+> "Imagine a criminal purchases 1,000 stolen card numbers for $10,000. Even if only 10% (100 cards) are valid, and each yields $500 in fraudulent purchases, that's $50,000 in revenue. A 400% return on investment. That is why carding persists."
+
+**B. The Criminal Ecosystem**
+
+Carders are not lone wolves. They operate in a sophisticated ecosystem:
+
+```
+┌─────────────────────────────────────────────────────────────────┐
+│                    THE CARDING ECOSYSTEM                        │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                 │
+│  DATA BREACHERS  →  DARK WEB MARKETS  →  CARDERS  →  CASHERS  │
+│       ↑                   ↑                  ↑          ↑       │
+│  (Steal card data)  (Sell in bulk)   (Validate &   (Convert   │
+│                                     purchase)    to cash)      │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
+```
+
+**Roles in the Ecosystem:**
+
+| Role | Function | Typical Location |
+|------|----------|------------------|
+| Data Breacher | Compromises merchant databases, steals card data | Technical forums, hacking groups |
+| Marketplace Operator | Runs dark web shop selling stolen data | Dark web (.onion) |
+| Carder | Purchases bulk data, validates cards | Telegram, forums |
+| Casher/Mule | Converts gift cards to cash/crypto | Local, often unwitting |
+
+**C. Why Traditional Defenses Fail**
+
+Carding persists because:
+1. **Scale**: Bots can test thousands of cards per minute 
+2. **Speed**: Attackers rotate IP addresses to avoid detection 
+3. **Low cost**: Carding tools are cheap or free 
+4. **High reward**: A single successful attack yields significant returns
+
+---
+
+#### 1.4 Discussion: Ethical Boundaries in Investigation (30 minutes)
+
+**Discussion Prompt:**
+
+"Now that we understand the ecosystem, let's discuss a scenario:
+
+*You are investigating a known carder. You discover they have a Telegram channel where they sell validated card data. You gain access to this channel as a 'potential buyer.' The carder offers you a sample card for free to prove their product works.*
+
+**What do you do?** "
+
+**Expected Discussion Points:**
+- Accepting the free card constitutes possession of stolen data
+- Even if not used, possession is illegal
+- Alternative: Document the offer as evidence of intent
+- Alternative: Obtain a warrant for undercover operations
+
+**Instructor Conclusion:**
+
+> "The correct answer is: you do NOT accept the card. You document the offer, screenshot the conversation, and present it as evidence of trafficking. The moment you take possession of that card, you become a co-conspirator in the eyes of the law."
+
+---
+
+### Day 2-3: Payment Card Architecture
+**Duration:** 12 hours (6 hours lecture + 6 hours lab)
+
+---
+
+#### 2.1 The Anatomy of a Credit Card (2 hours lecture)
+
+**Instructor Script:**
+
+"Before we can understand how carding works, we must understand what criminals are after. Let me walk you through a credit card's anatomy."
+
+**A. Physical Card Components**
+
+Draw this on the board or project a card image:
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│  ████ ████ ████ ████                                        │
+│  ▓▓▓▓ ▓▓▓▓ ▓▓▓▓ ▓▓▓▓          Bank Name                    │
+│                                                             │
+│  VISA                                                        │
+│                                                             │
+│  12/25                                                      │
+│                                                             │
+│  Cardholder Name                                            │
+│                                                             │
+│  ┌─────────────────────────────────────────────────────┐    │
+│  │  Magstripe (Track 1 & Track 2 data)                │    │
+│  └─────────────────────────────────────────────────────┘    │
+│                                                             │
+│  Security Code: 123                                         │
+└─────────────────────────────────────────────────────────────┘
+```
+
+**B. The Data Criminals Want**
+
+**Track 1 Data (Alpha-numeric, 79 characters):**
+- Format: `B1234567890123456^DOE/JOHN^2512100000000`
+- Contains: Card number, cardholder name, expiry, service code, discretionary data
+
+**Track 2 Data (Numeric, 40 characters):**
+- Format: `1234567890123456=25121000000000`
+- Contains: Card number, expiry, service code, discretionary data
+
+**The CVV/CVC:**
+- 3-4 digit security code
+- NOT stored on the magnetic stripe
+- Required for "card-not-present" transactions
+
+**The Attacker's Perspective:**
+
+> "From a criminal's perspective, the most valuable data is the **Track 2** data because it contains only the essential information needed to clone a card: the card number and expiry date. The CVV is only needed for online transactions. For physical card cloning, the magnetic stripe data is sufficient."
+
+**C. The BIN (Bank Identification Number)**
+
+The first 6 digits of a credit card identify the issuing bank. This is crucial for attackers.
+
+**BIN Example:**
+- `453210` - Visa, issued by Bank of America
+- `542418` - Mastercard, issued by Chase
+
+**Why BIN Matters to Attackers:**
+
+1. **Predictability**: Cards from the same BIN follow the same number pattern
+2. **Geographic targeting**: Criminals can target specific banks/countries
+3. **BIN tables**: Criminals maintain databases of BINs with issuer information
+
+**Real-World Example:**
+
+> "A criminal knows that all cards starting with 453210 are from Bank of America. They also know the Luhn algorithm used to validate card numbers. Using this, they can systematically generate thousands of possible card numbers and test them against payment gateways. This is a BIN attack."
+
+---
+
+#### 2.2 The Authorization Flow (2 hours lecture)
+
+**Instructor Script:**
+
+"Understanding how a transaction is processed is critical because carding exploits specific weaknesses in this flow."
+
+**A. The Payment Flow Diagram**
+
+```
+┌─────────────┐    ┌─────────────┐    ┌─────────────┐
+│   Customer  │    │   Merchant  │    │   Acquirer  │
+│ (Cardholder)│───▶│   (Store)   │───▶│   (Bank)    │
+└─────────────┘    └─────────────┘    └─────────────┘
+                                               │
+                                               ▼
+                                         ┌─────────────┐
+                                         │   Card      │
+                                         │   Network   │
+                                         │ (Visa/MC)   │
+                                         └─────────────┘
+                                               │
+                                               ▼
+┌─────────────┐    ┌─────────────┐    ┌─────────────┐
+│  Cardholder │◀───│   Issuer    │◀───│             │
+│  Bank       │    │   (Bank)    │    │             │
+│  Statement  │    │             │    │             │
+└─────────────┘    └─────────────┘    └─────────────┘
+```
+
+**B. Step-by-Step Flow**
+
+1. **Authorization Request**: Customer submits card details
+2. **Merchant Forwarding**: Merchant sends request to acquirer (their bank)
+3. **Network Routing**: Acquirer routes to card network (Visa/Mastercard)
+4. **Issuer Processing**: Network sends to issuer (customer's bank)
+5. **Authorization Response**: Issuer approves/declines
+6. **Response Returned**: Approval/decline flows back to merchant
+7. **Settlement**: Funds transferred (later, not real-time)
+
+**C. The Attacker's Weak Point**
+
+> "The weakness carders exploit is the **authorization request**. Every time a card is submitted, the issuer sends back an approval or decline code. These codes leak information that carders use to validate cards." 
+
+**Authorization Response Codes:**
+
+| Code | Meaning | Attacker's Interpretation |
+|------|---------|--------------------------|
+| 00 | Approved | **VALID CARD** - Jackpot |
+| 02 | Referral | Potentially valid, needs manual review |
+| 05 | Declined | Invalid or insufficient funds |
+| 12 | Invalid transaction | Malformed request |
+| 14 | Invalid card number | **INVALID CARD** - Try another |
+| 51 | Insufficient funds | Card is valid but has no balance |
+| 54 | Expired card | Card exists but is expired |
+| 61 | Exceeds withdrawal limit | Card is valid but needs smaller amount |
+
+**The Attacker's Tactic:**
+
+> "When carders see response code 51 (insufficient funds) or 61 (exceeds limit), they know the card is valid but cannot be used immediately. They will save these cards for later, hoping the cardholder will add funds before the card is reported stolen."
+
+---
+
+#### 2.3 Transaction Log Analysis (2 hours lecture + 2 hours lab)
+
+**Instructor Script:**
+
+"Transaction logs are the most valuable evidence in a carding investigation. Let me show you how to read them."
+
+**A. ISO 8583 Message Structure**
+
+The international standard for payment transactions includes many data elements. The most important for investigators:
+
+| Data Element | Field | What It Contains |
+|--------------|-------|------------------|
+| DE003 | Processing Code | Transaction type (purchase, refund, etc.) |
+| DE004 | Amount | Transaction amount |
+| DE014 | Expiry Date | Card expiration date |
+| DE035 | Track 2 Data | Card number, expiry, service code |
+| DE038 | Retrieval Reference Number | Unique transaction ID |
+| DE039 | Action Code | Approval/decline code |
+| DE048 | Additional Data | CVV response, AVS response |
+
+**B. Sample Transaction Log (Simulated)**
+
+```
+========================================================================
+TRANSACTION LOG - MERCHANT ID: M-2374
+DATE: 2024-12-01
+========================================================================
+
+TIME     | AMOUNT | DE039 | DE035 (Partial)     | IP_ADDRESS
+---------|--------|-------|---------------------|-----------------
+00:01:23 | $0.50  | 51    | 453210****0001      | 192.168.1.100
+00:01:27 | $0.50  | 14    | 453210****0002      | 192.168.1.100
+00:01:31 | $0.50  | 00    | 453210****0003      | 192.168.1.101
+00:01:35 | $0.50  | 14    | 453210****0004      | 192.168.1.100
+00:01:39 | $0.50  | 51    | 453210****0005      | 192.168.1.102
+00:01:43 | $0.50  | 00    | 453210****0006      | 192.168.1.101
+... (500+ attempts in 60 minutes)
+========================================================================
+```
+
+**C. What This Log Tells an Investigator**
+
+1. **All amounts are $0.50** - Test transactions
+2. **All cards share BIN 453210** - Targeted attack on Bank of America
+3. **Rapid timing (4 seconds between attempts)** - Automated bot
+4. **Multiple IP addresses** - IP rotation (proxies)
+5. **Mixed responses** - Some valid (00), some declined (14), some with no balance (51)
+
+**The Attacker's Analysis:**
+
+> "The carder running this attack will sort the results: cards with response 00 go to the 'active' pile, cards with 51 go to the 'watch' pile, and cards with 14 are discarded. In this log, they found two valid cards (0003 and 0006) in less than 2 minutes."
+
+**D. Real-World Impact Statistics**
+
+Current statistics show a **140% increase** in credit card fraud attacks against e-commerce merchants over the past three years . Carding is not a small problem—it is growing exponentially.
+
+---
+
+#### 2.4 Lab Exercise: Transaction Log Analysis (4 hours)
+
+**Lab Setup:**
+
+Students are provided with a CSV file containing 1,000 simulated transactions from a merchant.
+
+**Student Tasks:**
+
+1. **Filter for test transactions** (amounts under $2.00)
+2. **Group by BIN** (first 6 digits) to identify targeting
+3. **Calculate success rate** for each BIN (approval rate)
+4. **Identify IP patterns** (single IP making many attempts)
+5. **Detect timing patterns** (automated vs. manual)
+6. **Produce intelligence report** summarizing findings
+
+**Sample Python Script (for analysis):**
+
+```python
+import pandas as pd
+import re
+
+# Load transaction log
+df = pd.read_csv('transaction_log.csv')
+
+# Filter test transactions (under $2.00)
+test_transactions = df[df['amount'] < 2.00]
+
+# Extract BIN (first 6 digits of card)
+def extract_bin(card_num):
+    card_str = str(card_num)
+    return card_str[:6] if len(card_str) >= 6 else None
+
+test_transactions['bin'] = test_transactions['card_number'].apply(extract_bin)
+
+# Calculate success rate per BIN
+success_rate_by_bin = (
+    test_transactions[test_transactions['response_code'] == '00']
+    .groupby('bin')
+    .size()
+    / test_transactions.groupby('bin').size()
+).sort_values(ascending=False)
+
+# Identify IPs with high failure rates
+ip_failure_rates = (
+    test_transactions[test_transactions['response_code'] != '00']
+    .groupby('ip_address')
+    .size()
+    .sort_values(ascending=False)
+)
+
+print("Success rates by BIN:")
+print(success_rate_by_bin.head(10))
+print("\nIP addresses with highest failure rates:")
+print(ip_failure_rates.head(10))
+```
+
+**Expected Output:**
+
+Students should identify:
+- The BIN being targeted (e.g., 453210 with 15% success rate)
+- The IP addresses making the most attempts
+- The timing pattern (4-7 seconds between attempts)
+
+**Report Template:**
+
+> "Intelligence Assessment: Carding Attack on Merchant M-2374
+> 
+> **Attack Type:** BIN Attack
+> **Targeted BIN:** 453210 (Bank of America)
+> **Scale:** 1,000 test attempts in 60 minutes
+> **Success Rate:** 12% (120 cards validated)
+> **Tactics:** IP rotation, small test amounts ($0.50), automated bot
+> **Recommendation:** Implement rate limiting on checkout endpoint; alert on multiple failed transactions from same BIN"
+
+---
+
+#### 2.5 Lab Exercise: Carding Forum Investigation (2 hours)
+
+**Instructor Setup:**
+
+Create a simulated carding forum (hosted on internal network) with:
+- Fake user profiles
+- Discussion threads about carding techniques
+- Sample "card dumps" for sale (redacted)
+- BIN tables
+
+**Student Tasks:**
+
+1. Navigate the forum to understand structure
+2. Identify top sellers (by post count/reputation)
+3. Extract BIN tables being sold
+4. Document discussion of techniques
+5. Produce OSINT report
+
+**What Students Should Find:**
+
+- The forum is categorized into sections: "Card Dumps," "BIN Tables," "Tutorials," "Reviews"
+- Sellers advertise with "Fresh" or "Live" guarantees
+- Prices vary based on card type (Visa vs. Mastercard) and freshness
+
+---
+
+### Day 4-5: Digital Evidence Fundamentals
+**Duration:** 8 hours (4 hours lecture + 4 hours lab)
+
+---
+
+#### 4.1 Chain of Custody (2 hours lecture)
+
+**Instructor Script:**
+
+"Chain of custody is the single most important concept in digital forensics. You can find the smoking gun on a suspect's computer, but if you cannot prove how you found it, the evidence will be excluded."
+
+**A. The Chain of Custody Concept**
+
+Think of it as a "documented timeline" showing:
+1. Who collected the evidence
+2. Where it was collected
+3. When it was collected
+4. How it was collected
+5. Who possessed it at all times
+6. That it was not altered
+
+**B. The Chain of Custody Process**
+
+```
+┌─────────────────┐
+│  EVIDENCE       │
+│  COLLECTION     │  ← Officer collects device, photographs
+└────────┬────────┘
+         │
+         ▼
+┌─────────────────┐
+│  EVIDENCE       │
+│  TRANSPORT      │  ← Officer transports to lab, logs movement
+└────────┬────────┘
+         │
+         ▼
+┌─────────────────┐
+│  EVIDENCE       │
+│  STORAGE        │  ← Evidence stored in secure location, logged
+└────────┬────────┘
+         │
+         ▼
+┌─────────────────┐
+│  EVIDENCE       │
+│  EXAMINATION    │  ← Forensic examiner accesses, documents access
+└────────┬────────┘
+         │
+         ▼
+┌─────────────────┐
+│  EVIDENCE       │
+│  COURT          │  ← Evidence presented in court
+└─────────────────┘
+```
+
+**C. Required Documentation**
+
+Every piece of digital evidence must have:
+
+| Documentation Item | Example |
+|--------------------|---------|
+| Evidence ID | E-001 |
+| Description | Laptop HDD, black Dell XPS 15 |
+| Collection Date | 2024-12-01 14:30 |
+| Collected By | Officer Smith |
+| SHA-256 Hash | a3f5c8e9... (64 chars) |
+| Storage Location | Evidence Locker A-12 |
+| Every Transfer | Log of who handled it and when |
+
+**The Attacker's Countermove:**
+
+> "Criminals know about chain of custody. They will argue in court that the evidence was planted or tampered with. The only defense is a perfect chain of custody log. Missing one signature can lose a case."
+
+---
+
+#### 4.2 Forensic Imaging (2 hours lecture)
+
+**Instructor Script:**
+
+"A forensic image is a bit-for-bit copy of a storage device. It captures every piece of data, including deleted files and unallocated space."
+
+**A. Why Forensic Images Matter**
+
+1. **Preservation**: Working on a copy protects the original
+2. **Complete**: Captures deleted data, not just visible files
+3. **Admissible**: Courts accept properly created images
+4. **Reproducible**: Multiple examiners can analyze the same image
+
+**B. The Forensic Imaging Process**
+
+1. **Write-Blocker**: Device that prevents modification of original
+2. **Imaging Tool**: Creates bit-for-bit copy
+3. **Hash Verification**: Confirms copy matches original
+4. **Documentation**: Logs all steps
+
+**C. Common Imaging Tools**
+
+| Tool | Platform | Cost |
+|------|----------|------|
+| FTK Imager | Windows | Free |
+| dd | Linux | Free (open source) |
+| EnCase | Windows | Commercial |
+| X-Ways | Windows | Commercial |
+
+**D. Using `dd` (Linux)**
+
+```bash
+# Create a forensic image of /dev/sda
+dd if=/dev/sda of=/media/external/evidence.dd bs=512 conv=noerror,sync
+
+# Generate SHA-256 hash
+sha256sum /media/external/evidence.dd
+
+# Split into manageable files
+dd if=/dev/sda bs=512 conv=noerror,sync | split -b 2G - /media/external/evidence.dd.
+```
+
+**E. Using FTK Imager (Windows)**
+
+1. Launch FTK Imager
+2. File → Create Disk Image
+3. Select source drive
+4. Choose image type (E01 or DD)
+5. Enter case information
+6. Verify hash at completion
+
+---
+
+#### 4.3 Hash Functions & Verification (1 hour lecture)
+
+**Instructor Script:**
+
+"Hash functions are mathematical algorithms that produce a unique 'fingerprint' of any digital data. If even one bit of the data changes, the hash changes completely."
+
+**A. Common Hash Algorithms**
+
+| Algorithm | Output Length | Use |
+|-----------|---------------|-----|
+| MD5 | 128 bits (32 hex chars) | Legacy, weak |
+| SHA-1 | 160 bits (40 hex chars) | Deprecated |
+| SHA-256 | 256 bits (64 hex chars) | Current standard |
+
+**B. Verifying Evidence Integrity**
+
+```bash
+# Generate SHA-256 hash of an image
+sha256sum evidence.dd
+
+# Output: a3f5c8e97b4d1f0a... evidence.dd
+
+# Verify against known hash
+echo "a3f5c8e97b4d1f0a... evidence.dd" | sha256sum -c -
+
+# Check: evidence.dd: OK
+```
+
+**The Attacker's Countermove:**
+
+> "An attacker who gains access to the evidence locker could replace the original with a modified copy. But they cannot generate the same hash. This is why hash verification at every stage is critical."
+
+---
+
+#### 4.4 Lab Exercise: Forensic Imaging Practice (4 hours)
+
+**Lab Setup:**
+
+- Student workstations with Windows and Linux
+- External hard drives for evidence storage
+- Sample "suspect" USB drives (pre-loaded with simulated evidence)
+- FTK Imager (Windows) and dd (Linux) installed
+
+**Student Tasks:**
+
+**Task 1: Create a Forensic Image Using FTK Imager**
+
+1. Connect the sample USB drive (write-blocked)
+2. Launch FTK Imager
+3. Create a disk image of the USB
+4. Select E01 format with compression
+5. Enter case information
+6. Document the SHA-256 hash
+7. Complete chain of custody form
+
+**Task 2: Create a Forensic Image Using dd (Linux)**
+
+1. Identify the USB device: `lsblk`
+2. Create image: `sudo dd if=/dev/sdb of=usb_image.dd bs=512 conv=noerror,sync`
+3. Generate hash: `sha256sum usb_image.dd`
+4. Split image: `split -b 2G usb_image.dd usb_image.dd.`
+5. Verify split files: `cat usb_image.dd.* | sha256sum`
+
+**Task 3: Chain of Custody Documentation**
+
+Complete the following form:
+
+```
+CHAIN OF CUSTODY - DIGITAL EVIDENCE
+
+Case Number: C-2024-001
+Evidence ID: E-001
+Description: 16GB USB Drive
+Hash (SHA-256): [student provides hash]
+
+Collection:
+  Date: ________  Time: ________
+  Collected By: ________ (Signature)
+  Location: ________
+
+Transfer to Laboratory:
+  Date: ________  Time: ________
+  Transferred By: ________ (Signature)
+  Received By: ________ (Signature)
+
+Storage:
+  Location: ________
+  Date Stored: ________
+  Stored By: ________ (Signature)
+
+Examination:
+  Date: ________  Time: ________
+  Examiner: ________ (Signature)
+  Purpose: ________
+
+Return to Storage:
+  Date: ________  Time: ________
+  Returned By: ________ (Signature)
+  Received By: ________ (Signature)
+
+Note: Any break in this chain may render evidence inadmissible.
+```
+
+**Task 4: Evidence Integrity Verification**
+
+1. Create a forensic image of the USB drive
+2. Make a copy of the image
+3. Modify one byte in the copy
+4. Generate hashes of both images
+5. Compare the hashes
+6. Document the difference
+
+**Expected Outcome:**
+
+Students should demonstrate:
+- Successful creation of a forensic image
+- Accurate hash generation
+- Complete chain of custody documentation
+- Understanding that any modification changes the hash
+
+---
+
+### Assessment for Module 1
+
+#### Written Exam (2 hours)
+
+**Section A: Multiple Choice (20 questions, 1 mark each)**
+
+Sample Questions:
+1. The first 6 digits of a credit card are called the:
+   a) CVV
+   b) Track 1
+   c) BIN
+   d) Authorization code
+
+2. A response code of "00" in a transaction log indicates:
+   a) Card declined
+   b) Card approved
+   c) Insufficient funds
+   d) Invalid card number
+
+3. The most common hash algorithm used for evidence integrity is:
+   a) MD5
+   b) SHA-1
+   c) SHA-256
+   d) Base64
+
+**Section B: Short Answer (5 questions, 4 marks each)**
+
+Sample Questions:
+1. Describe the chain of custody process and why it is important.
+2. Explain the payment authorization flow.
+3. What is a BIN attack and how does it work?
+
+**Section C: Practical Analysis (1 question, 20 marks)**
+
+Provide a transaction log with 50 entries. Students must:
+- Identify the BIN being targeted
+- Calculate the success rate
+- Identify evidence of bot activity
+- Write an intelligence report
+
+**Answer Key:**
+
+Students should identify:
+- BIN: 453210 (or whatever is in the log)
+- Success rate: number of approvals / total attempts
+- Bot evidence: regular timing, identical transaction amounts
+- Report: actionable intelligence on the attack
+
+**Passing Score:** 80%
+
+---
+
+### Practical Assessment (4 hours)
+
+**Scenario:**
+
+Students receive a USB drive containing files from a "suspect." They must:
+
+1. **Preserve the evidence** by creating a forensic image
+2. **Document** the chain of custody
+3. **Identify** any evidence of carding activity
+4. **Produce** a forensic report
+
+**Student Deliverables:**
+
+- Forensic image (with hash)
+- Chain of custody form
+- Forensic report summarizing findings
+
+**Grading Rubric:**
+
+| Criteria | Excellent (5) | Satisfactory (3) | Needs Improvement (1) |
+|----------|---------------|------------------|-----------------------|
+| Imaging | Correctly created, verified | Created but hash issues | Missing or incomplete |
+| Documentation | Complete, signed | Mostly complete | Missing signatures |
+| Report | Clear, actionable | Some key points missed | Unclear or missing |
+
+**Passing Score:** 70% across all criteria
+
+---
+
+### End of Module 1
+
+**Instructor Closing Remarks:**
+
+"Officers, you have completed the first module. By now, you should understand:
+
+1. The legal framework governing your investigations
+2. How credit card transactions work
+3. How to read transaction logs
+4. How to preserve digital evidence
+5. How to document chain of custody
+
+In Module 2, we will move from theory to practice. You will learn how carders configure VPNs, how bots work, and how to access dark web markets for OSINT.
+
+**Remember:** The knowledge you have gained here is a tool for justice. Use it wisely."
+
+---
+
+### Instructor Resources Checklist
+
+**To prepare for Module 1, ensure you have:**
+
+- [ ] Course syllabus printed for each student
+- [ ] Ethics agreement forms
+- [ ] Sample transaction logs (CSV format)
+- [ ] Virtual machines with forensic tools
+- [ ] Sample USB drives for imaging exercise
+- [ ] Chain of custody forms
+- [ ] Written exam and answer key
+- [ ] Practical assessment materials
+
+**Recommended Reading for Instructors:**
+
+1. "The Art of Memory Forensics" - Hale Ligh, et al. (reference for later modules)
+2. "Digital Forensics with Open Source Tools" - Cory Altheide
+3. Fraud detection documentation from payment processors
+4. Recent case law on digital evidence admissibility
+
+---
+
+**END OF MODULE 1 LECTURE NOTES**
